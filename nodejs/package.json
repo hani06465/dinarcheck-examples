@@ -1,0 +1,16 @@
+{
+  "name": "dinarcheck-examples",
+  "version": "1.0.0",
+  "description": "Official Node.js integration examples for the DinarCheck Ethiopian payment receipt verification API (https://dinarcheck.com).",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "verify:sms": "node verify_sms.js",
+    "verify:screenshot": "node verify_screenshot.js"
+  },
+  "homepage": "https://dinarcheck.com/docs",
+  "license": "MIT"
+}
